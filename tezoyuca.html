@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>PORTAL TURISTICO DE TEZOYUCA </title>
+<link rel="stylesheet" href="tezoyuca.css">
+ <link rel="stylesheet" href="scientific_gallery.css"> </head>
+<body>
+
+<h1>PORTAL TURISTICO DE TEZOYUCA </h1>
+
+<div class="galeria">
+
+<div class="card" onclick="abrirModal('IMAGEN2.jpg')">
+<div class="imagen">
+<img src="IMAGEN2.jpg" alt="IGLESIAS HISTORICA">
+</div>
+<div class="texto">Los lugares importantes en Tezoyuca incluyen la Parroquia de San Buenaventura y la Iglesia de la Resurrección por su valor histórico y festividades, el Cerro Cuautepec por sus ruinas piramidales y el sitio histórico de San Bartolomé Tequisistlán, que conserva restos de una antigua celda de la Inquisición..</div>
+</div>
+
+<div class="card" onclick="abrirModal('IMAGEN3.jpg')">
+
+<div class="imagen">
+<img src="IMAGEN3.jpg" alt="FESTIVIDADES">
+</div>
+<div class="texto"> Las principales festividades de Tezoyuca, Estado de México, son la Feria de la Ascensión, que se celebra en el miércoles previo a la Ascensión del Señor; la fiesta en honor a San Buenaventura el 15 de julio; y las celebraciones del Señor de la Resurrección, el domingo posterior al Viernes Santo.</div>
+</div>
+
+<div class="card" onclick="abrirModal('IMAGEN4.jpg')">
+<div class="imagen">
+<img src="IMAGEN4.jpg" alt="ARTESANIAS">
+</div>
+<div class="texto"> Las artesanias que practican en tezoyuca son Cerámica.
+Textiles.
+Madera.
+Trabajo en metal.
+Fuegos artificiales.
+</div>
+</div>
+<a href="indextezoyuca.html" class="boton-redondo">Regresar</a>
+<style>
+.boton-redondo {
+  position: fixed;          /* Permite colocarlo en una posición fija */
+  bottom: 20px;             /* Distancia desde la parte inferior */
+  right: 20px;              /* Distancia desde el lado derecho */
+  background-color: #c084fc; /* Color lila */
+  color: white;             /* Texto blanco */
+  border: none;             /* Sin borde */
+  border-radius: 50%;       /* Hace el botón completamente redondo */
+  width: 60px;              /* Ancho del botón */
+  height: 60px;             /* Alto del botón */
+  text-align: center;       /* Centra el texto horizontalmente */
+  line-height: 60px;        /* Centra el texto verticalmente */
+  font-size: 16px;          /* Tamaño del texto */
+  font-weight: bold;        /* Texto más visible */
+  text-decoration: none;    /* Quita el subrayado */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Sombra elegante */
+  transition: all 0.3s ease; /* Animación al pasar el mouse */
+}
+
+.boton-redondo:hover {
+  background-color: #a855f7; /* Lila más oscuro al pasar el mouse */
+  transform: scale(1.1);     /* Efecto de agrandarse un poco */
+}
+</style>
+
+
+</div> <div id="modal" class="modal">
+<span class="cerrar" onclick="cerrarModal()">×</span>
+
+<img id="modal-img" class="modal-contenido" src="" alt="Imagen ampliada científica">
+</div>
+
+<script>
+// Función que se ejecuta cuando se hace clic en una tarjeta
+function abrirModal(imagen) {
+// Muestra el modal (display: flex)
+document.getElementById("modal").style.display = "flex";
+
+// Cambia la imagen del modal según la que se haya hecho clic
+document.getElementById("modal-img").src = imagen;
+}
+
+// Función para cerrar el modal
+function cerrarModal() {
+// Oculta el modal (display: none)
+document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>

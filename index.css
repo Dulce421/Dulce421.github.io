@@ -1,0 +1,236 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ede7f6; /* Very light lavender */
+    text-align: justify;
+    color: #4a148c; /* Deep violet for main text */
+}
+
+header {
+    background-color: #673ab7; /* Medium violet */
+    color: white; /* White text for contrast */
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em; /* Slightly larger heading */
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #512da8; /* Slightly darker violet for nav */
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Align logo and text vertically */
+}
+
+.logo img {
+    width: 45px; /* Slightly adjusted size */
+    height: auto;
+    margin-right: 15px;
+    border-radius: 50%; /* Make logo round if desired */
+    border: 2px solid white;
+}
+
+nav ul li {
+    margin: 0 18px; /* More spacing */
+}
+
+nav ul li a {
+    color: white; /* White text for nav links */
+    text-decoration: none;
+    padding: 12px 20px; /* More padding for clickable area */
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+nav ul li a:hover {
+    background-color: #7e57c2; /* Lighter violet on hover */
+    border-radius: 5px;
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px 20px; /* More margin around the container */
+    gap: 20px; /* Space between flex items */
+}
+
+section {
+    flex: 2; /* Takes more space than aside */
+    min-width: 600px; /* Minimum width before wrapping */
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative; /* Needed for absolute positioning of image inside */
+}
+
+article {
+    background-color: #f3e5f5; /* Lightest lavender for articles */
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05); /* Inner shadow for subtle depth */
+}
+
+article h3 {
+    color: #4a148c; /* Deep violet for article headings */
+    margin-top: 0;
+}
+
+aside {
+    flex: 1; /* Takes less space than section */
+    min-width: 300px; /* Minimum width before wrapping */
+    background-color: #d1c4e9; /* Light purple for aside */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Align text left within aside */
+    color: #311b92; /* Darker violet for aside text */
+}
+
+aside h2 {
+    text-align: center;
+    color: #4a148c;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+aside li {
+    margin-bottom: 10px;
+    list-style-type: disc; /* Use discs for list items */
+    margin-left: 20px;
+}
+
+/* Specific styling for the .imagentres */
+.imagentres {
+    width: 25%; /* Adjust width for better fit */
+    max-width: 200px; /* Max size to prevent it from getting too big */
+    position: absolute;
+    right: 20px; /* Position it to the right */
+    top: 50px; /* Starting position from the top of the section */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    animation: moverArribaAbajo 8s infinite alternate ease-in-out; /* Slower animation */
+}
+
+@keyframes moverArribaAbajo {
+    0% {
+        transform: translateY(0); /* Start at original position */
+    }
+    100% {
+        transform: translateY(100px); /* Move down by 100px */
+    }
+}
+
+/* Note: .imagencuatro was not present in the HTML provided,
+   but I'll keep the styling just in case it's added later. */
+.imagencuatro {
+    width: 70%;
+    margin-top: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    display: block; /* Ensures it takes its own line and margin auto works */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+footer {
+    background-color: #4527a0; /* Darker violet for footer */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 0.9em;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 992px) {
+    .container {
+        flex-direction: column; /* Stack columns on medium screens */
+        margin: 20px 15px;
+    }
+
+    section, aside {
+        min-width: unset; /* Remove min-width constraint */
+        width: 100%; /* Take full width */
+        margin: 0; /* Remove specific margins, gap handles spacing */
+        padding: 20px;
+    }
+
+    aside {
+        margin-top: 20px; /* Add space when stacked */
+    }
+
+    .imagentres {
+        position: static; /* Remove absolute positioning */
+        width: 60%; /* Adjust size */
+        margin: 15px auto; /* Center it below text */
+        display: block; /* Make it a block element to center */
+        animation: none; /* Disable animation for smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 2em; /* Smaller font for small screens */
+    }
+
+    nav ul {
+        flex-direction: column; /* Stack nav items */
+        padding-top: 10px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .logo img {
+        margin-bottom: 10px;
+        margin-right: 0; /* No right margin when stacked */
+    }
+
+    section, aside {
+        padding: 15px; /* Less padding on very small screens */
+    }
+    .boton-redondo {
+background-color: #ff00e6; /* Azul de fondo */
+color: white; /* Texto blanco */
+width: 60px; /* Ancho del botón */
+height: 60px; /* Alto igual para hacerlo circular */
+border-radius: 50%; /* Hace el botón completamente redondo */
+text-decoration: none; /* Quita el subrayado del enlace */
+font-size: 16px; /* Tamaño del texto */
+
+display: flex; /* Para centrar el contenido */
+align-items: center; /* Centrado vertical */
+justify-content: center; /* Centrado horizontal */
+position: absolute; /* Posición absoluta */
+right: 20px; /* Alineado a la derecha */
+top: 20px; /* Separado del borde superior */
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Sombra opcional */
+transition: background-color 0.3s;
+}
+}

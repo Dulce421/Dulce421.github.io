@@ -1,0 +1,110 @@
+/* Estilos generales para el cuerpo del documento */ 
+body { 
+margin: 0; /* Elimina el margen por defecto del navegador */ 
+font-family: Arial, sans-serif; /* Fuente del texto */ 
+background-color: #f7d1e4; /* Color de fondo / 
+color: white; /* Color del texto general */ 
+} 
+/* Estilo para el título principal */ 
+h1 { 
+text-align: center; /* Centra el texto horizontalmente */ 
+padding: 20px; /* Espacio interno alrededor del texto */ 
+font-size: 40px; /* Tamaño grande del texto */ 
+letter-spacing: 3px; /* Espaciado entre letras */ 
+} 
+/* Contenedor de todas las tarjetas de imágenes */ 
+.galeria { 
+display: flex; /* Usa modelo de caja flexible */ 
+
+flex-wrap: wrap; /* Permite que los elementos se acomoden en varias líneas */ 
+justify-content: center; /* Centra los elementos horizontalmente */ 
+gap: 20px; /* Espacio entre cada tarjeta */ 
+padding: 20px; /* Espacio interno del contenedor */ 
+} 
+/* Estilos individuales para cada tarjeta */ 
+.card { 
+background-color: white; /* Fondo blanco para la tarjeta */ 
+color: black; /* Texto negro dentro de la tarjeta */ 
+width: 220px; /* Ancho fijo de cada tarjeta */ 
+border-radius: 10px; /* Bordes redondeados */ 
+overflow: hidden; /* Oculta contenido que sobresalga */ 
+box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* Sombra debajo de la tarjeta */ 
+cursor: pointer; /* Cambia el cursor a mano al pasar por encima */ 
+transition: transform 0.3s; /* Suaviza la animación de transformación */ 
+} 
+/* Efecto cuando el usuario pasa el mouse sobre la tarjeta */ 
+.card:hover { 
+transform: scale(1.05); /* Agranda un poco la tarjeta al pasar el cursor */ 
+} 
+/* Imagen dentro de la tarjeta */ 
+.imagen img { 
+width: 100%; /* Ocupa todo el ancho del contenedor */ 
+height: 200px; /* Altura fija */ 
+object-fit: cover; /* Ajusta la imagen sin deformarla */ 
+border-top-left-radius: 10px; /* Bordes redondeados arriba izquierda */ 
+border-top-right-radius: 10px; /* Bordes redondeados arriba derecha */ 
+} 
+/* Texto descriptivo debajo de la imagen */ 
+.texto { 
+padding: 15px; /* Espacio interno */ 
+font-size: 14px; /* Tamaño pequeño de texto */ 
+text-align: center; /* Centra el texto horizontalmente */ 
+} 
+/* ===== Modal (ventana emergente de imagen ampliada) ===== */ 
+.modal { 
+display: none; /* Oculto por defecto */ 
+position: fixed; /* Se mantiene en la misma posición al hacer scroll */ 
+z-index: 100; /* Superpone el modal sobre otros elementos */ 
+top: 0; 
+left: 0; 
+width: 100%; /* Cubre toda la pantalla */ 
+height: 100%; 
+background-color: rgba(0, 0, 0, 0.8); /* Fondo semitransparente negro */ 
+justify-content: center; /* Centra la imagen horizontalmente */ 
+align-items: center; /* Centra la imagen verticalmente */ 
+} 
+/* Imagen ampliada dentro del modal */ 
+.modal-contenido { 
+max-width: 90%; /* No permite que la imagen sea mayor al 90% del ancho */ 
+max-height: 90%; /* Limita también la altura */ 
+border-radius: 10px; /* Bordes redondeados */ 
+box-shadow: 0 0 20px white; /* Brillo blanco alrededor de la imagen */ 
+} 
+/* Botón "X" para cerrar el modal */ 
+.cerrar { 
+position: absolute; /* Se posiciona respecto a la ventana */ 
+top: 30px; /* Distancia desde el borde superior */ 
+right: 40px; /* Distancia desde el borde derecho */ 
+font-size: 40px; /* Tamaño grande del ícono */ 
+color: white; /* Color blanco del ícono */ 
+cursor: pointer; /* Cambia el cursor a mano */ 
+font-weight: bold; /* Hace la X más gruesa */ 
+z-index: 101; /* Encima incluso del modal */ 
+
+
+.boton-redondo {
+  position: fixed;          /* Permite colocarlo en una posición fija */
+  bottom: 20px;             /* Distancia desde la parte inferior */
+  right: 20px;              /* Distancia desde el lado derecho */
+  background-color: #c084fc; /* Color lila */
+  color: white;             /* Texto blanco */
+  border: none;             /* Sin borde */
+  border-radius: 50%;       /* Hace el botón completamente redondo */
+  width: 60px;              /* Ancho del botón */
+  height: 60px;             /* Alto del botón */
+  text-align: center;       /* Centra el texto horizontalmente */
+  line-height: 60px;        /* Centra el texto verticalmente */
+  font-size: 16px;          /* Tamaño del texto */
+  font-weight: bold;        /* Texto más visible */
+  text-decoration: none;    /* Quita el subrayado */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Sombra elegante */
+  transition: all 0.3s ease; /* Animación al pasar el mouse */
+}
+
+.boton-redondo:hover {
+  background-color: #a855f7; /* Lila más oscuro al pasar el mouse */
+  transform: scale(1.1);     /* Efecto de agrandarse un poco */
+}
+
+
+}
